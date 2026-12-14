@@ -1,0 +1,81 @@
+ЛИЦЕНЗИЯ НА МОДЫ И ЛАУНЧЕР UNIVERSE MERCS
+Версия 1.1 от 14 декабря 2026 г.
+(c) 2026 Whisky. Все права защищены.
+
+1. О ЧЁМ ЭТА ЛИЦЕНЗИЯ
+Моды ShuMercs (Реновация), ShuMercsHQ, RiseOfTheProtectorate, ProtNotSoMiniIcons и программа-лаунчер Universe Mercs (далее вместе - Мод) - авторские модификации и программа для игры "Космические рейнджеры HD: Революция". Автор и правообладатель Мода - Whisky (далее - Автор).
+Лицензия действует на всё, что создано Автором: скрипты и их исходные тексты, библиотеки (DLL), тексты, изображения, анимации, модели, видео, музыку и звуки, настройки, а также на подбор и расположение этих материалов в Моде.
+Скачивая, устанавливая или используя Мод, вы принимаете условия этой лицензии. Не согласны - не используйте Мод.
+
+2. ЧТО РАЗРЕШЕНО
+- Скачать Мод из официального источника и играть с ним - бесплатно и для себя.
+- Делиться ссылкой на официальный источник.
+- Показывать игру с Модом: трансляции, видео, снимки экрана, обзоры - с названием Мода и именем Автора.
+- Менять файлы Мода для себя, никому их не передавая.
+
+3. ЧТО ЗАПРЕЩЕНО БЕЗ ПИСЬМЕННОГО РАЗРЕШЕНИЯ АВТОРА
+- Распространять Мод или его части: выкладывать на других серверах Discord, на сайтах, в облачных хранилищах и файлообменниках, включать в сборки и наборы модов.
+- Распространять изменённый Мод, его переделки, переводы, дополнения и любые работы, созданные на его основе.
+- Использовать части Мода (код, тексты, графику, звук, видео) в других модах и проектах.
+- Убирать или менять сведения об Авторе и эту лицензию, выдавать Мод или его части за свою работу.
+- Извлекать из Мода доход: продавать его, давать к нему доступ за плату или за пожертвования.
+
+4. РАЗРЕШЕНИЕ
+Разрешение даёт только Автор, письменно. Разрешение, данное одному лицу, не действует для других и может быть отозвано Автором.
+Официальные источники Мода:
+- Discord-сервер «Universe - Space Rangers Mods»: https://discord.gg/rWU6hEmDR
+- Telegram-канал «Курилка у шлюза» (закрытый, доступ через Boosty);
+- лаунчер Universe Mercs и хранилище, из которого он загружает файлы.
+Связь с Автором: Discord, ник whisky2501.
+
+5. ЧУЖИЕ МАТЕРИАЛЫ
+Лицензия не касается того, что Автору не принадлежит: самой игры и её материалов, а также материалов других модов и их авторов, которые используются в Моде или нужны для его работы. Права на них остаются у их владельцев.
+
+6. НАРУШЕНИЕ УСЛОВИЙ
+При нарушении условий право пользоваться Модом прекращается само собой. Автор вправе потребовать убрать материалы, обратиться к администрации площадки, где они размещены (в том числе в Discord с жалобой на нарушение авторских прав), и защищать свои права другими законными способами.
+
+7. БЕЗ ГАРАНТИЙ
+Мод передаётся "как есть". Автор не отвечает за ущерб, связанный с его использованием.
+
+======================================================================
+
+LICENSE FOR THE UNIVERSE MERCS MODS AND LAUNCHER
+Version 1.1, December 14, 2026
+(c) 2026 Whisky. All rights reserved.
+
+1. SCOPE
+The mods ShuMercs (Renovation), ShuMercsHQ, RiseOfTheProtectorate, ProtNotSoMiniIcons and the Universe Mercs launcher program (together the "Mod") are original modifications and a program for the game "Space Rangers HD: A War Apart". The author and copyright holder of the Mod is Whisky (the "Author").
+This license covers everything created by the Author: scripts and their source code, libraries (DLL), texts, images, animations, models, video, music and sounds, configuration, and the selection and arrangement of these materials in the Mod.
+By downloading, installing or using the Mod you accept this license. If you do not agree, do not use the Mod.
+
+2. YOU MAY
+- Download the Mod from an official source and play with it, free of charge, for personal use.
+- Share a link to the official source.
+- Show gameplay with the Mod (streams, videos, screenshots, reviews), naming the Mod and the Author.
+- Change the Mod's files for your own use, without passing them to anyone.
+
+3. WITHOUT THE AUTHOR'S WRITTEN PERMISSION YOU MAY NOT
+- Distribute the Mod or any part of it: upload it to other Discord servers, websites, cloud storage or file sharing services, or include it in mod packs and builds.
+- Distribute a modified Mod, its reworks, translations, add-ons or any work based on it.
+- Use parts of the Mod (code, texts, graphics, sound, video) in other mods and projects.
+- Remove or change the Author's credits or this license, or present the Mod or its parts as your own work.
+- Make money from the Mod: sell it or give access to it for payment or donations.
+
+4. PERMISSION
+Permission is given only by the Author, in writing. Permission given to one party does not extend to anyone else and may be withdrawn by the Author.
+Official sources of the Mod:
+- the Discord server "Universe - Space Rangers Mods": https://discord.gg/rWU6hEmDR
+- the Telegram channel "Курилка у шлюза" (closed, access through Boosty);
+- the Universe Mercs launcher and the storage it downloads files from.
+Contact: Discord, user name whisky2501.
+
+5. THIRD-PARTY MATERIALS
+This license does not cover anything the Author does not own: the game itself and its assets, and materials of other mods and their authors that the Mod uses or requires. Rights to them remain with their owners.
+
+6. VIOLATION
+If you break these terms, your right to use the Mod ends automatically. The Author may demand removal of the materials, contact the administration of the platform where they are hosted (including a copyright infringement report to Discord), and protect their rights by any other lawful means.
+
+7. NO WARRANTY
+The Mod is provided "as is". The Author is not liable for any damage related to its use.
+
+The Russian and English texts are equally valid; if they differ, the Russian text prevails.
