@@ -4,6 +4,7 @@ M|ShusRangers\ShuMercsHQ
 M|ShusRangers\RiseOfTheProtectorate
 M|ShusRangers\ProtNotSoMiniIcons
 L|94597cb0874d1635fafab7f80d197cb61c31f0ee
+E|0.1.1.0|1219584|695118902907cd03076ae59c66d43aae0edb69ce|UniverseMercs_0.1.1.0.exe
 B|https://github.com/Whisky20/universe-mercs/releases/download/packs/
 U|e836c8f25f0817140defb9ce7afd920f09237dd8
 S|Evolution\EvoAmmoBox
