@@ -375,6 +375,8 @@ S|Tweaks\MenuTQRobotsMapUnlocker
 S|ZeaDeathWish
 S|Tweaks\LeoDomikShipsUpdate15
 S|Tweaks\LeoDomikShipsUpdate30
+S|Tweaks\German
+S|Tweaks\Spanish
 N|Солянка|Solyanka|AnotherMods\AMod_CammonPanel
 N|Солянка|Solyanka|AnotherMods\AMod_DefStation
 N|Солянка|Solyanka|AnotherMods\AMod_Invaders
