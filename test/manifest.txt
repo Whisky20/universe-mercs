@@ -1,0 +1,4 @@
+V|0.0.1|проба сети
+B|https://github.com/Whisky20/universe-mercs/releases/download/packs/
+P|RiseOfTheProtectorate_DATA_PlanetMap_5ff6e371c225.zip|537|8ac78c4513ffcd6533c9ed27381d2ba35c973489
+F|Mods\ShusRangers\RiseOfTheProtectorate\DATA\PlanetMap\ProtPlanetMap.png|277|f0f3bec56246963f5733609370694840a323b66a|RiseOfTheProtectorate_DATA_PlanetMap_5ff6e371c225.zip
