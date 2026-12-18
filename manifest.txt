@@ -1,11 +1,11 @@
-V|1.0.41|18.12.2026
+V|1.0.42|18.12.2026
 M|ShusRangers\ShuMercs
 M|ShusRangers\ShuMercsHQ
 M|ShusRangers\RiseOfTheProtectorate
 M|ShusRangers\ProtNotSoMiniIcons
 W|ShusRangers\ProtNotSoMiniIcons|Tweaks\NotSoMiniIcons
 L|94597cb0874d1635fafab7f80d197cb61c31f0ee
-E|0.1.10.0|1282048|ece04097742e9d4e37d8a55cd2273d8c85404d77|UniverseMercs_0.1.10.0.exe
+E|0.1.11.0|1299456|875392a6f0112caa86d20588e01bd1f6b5a1d0bd|UniverseMercs_0.1.11.0.exe
 B|https://github.com/Whisky20/universe-mercs/releases/download/packs/
 U|e836c8f25f0817140defb9ce7afd920f09237dd8
 S|Evolution\EvoAmmoBox
