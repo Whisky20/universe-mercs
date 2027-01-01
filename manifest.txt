@@ -6,7 +6,7 @@ M|ShusRangers\ProtNotSoMiniIcons
 M|ShusRangers\ProtCarrierDev
 W|ShusRangers\ProtNotSoMiniIcons|Tweaks\NotSoMiniIcons
 L|94597cb0874d1635fafab7f80d197cb61c31f0ee
-E|0.1.13.0|1307136|0bed432f0da87fa2d405077689ee10bbcc3f731d|UniverseMercs_0.1.13.0.exe
+E|0.1.14.0|1311232|c2fde75006385f6c1c13c29e0e84e16218f8621e|UniverseMercs_0.1.14.0.exe
 B|https://github.com/Whisky20/universe-mercs/releases/download/packs/
 U|e836c8f25f0817140defb9ce7afd920f09237dd8
 S|Evolution\EvoAmmoBox
